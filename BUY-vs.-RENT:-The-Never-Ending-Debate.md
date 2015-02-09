@@ -10,7 +10,7 @@ This is the first obvious factor to consider. To start with, you have to make su
 
 If you are to use your construction equipment, consider the length of time you would need to use it for. Renting can be considered when you would only use it for a short period of time but if you are trying to build something consistently and would take time, say a decade to build, you may want to own your own equipment but make sure you purchase it from trusted quality brands and manufacturers. Axis Capital Group has a lot of high-quality brands that are guaranteed new.  
 
-**3.	Usage **
+**3.	Usage**
 
 The load and frequency of usage should also be considered. In infrastructure business, there are lots of tools and equipments that should be used for specific needs. It may be too expensive to own each of these tools but it may create a good impression towards your clients if they see that you own appropriate equipment for the job.
 
